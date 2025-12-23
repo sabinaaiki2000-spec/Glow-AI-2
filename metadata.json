@@ -1,0 +1,7 @@
+{
+  "name": "Glow AI – Beauty Transformation Engine",
+  "description": "A professional AI-powered beauty analysis and transformation planner that provides personalized grooming, skin, and lifestyle advice with AI glow-up visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
